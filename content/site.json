@@ -46,7 +46,7 @@
   ],
   "working_papers": [
     {
-      "title": "Forward Guidance and Financial Conditions",
+      "title": "Forward Guidance with Noisy Financial Conditions",
       "coauthors": [
         "Ricardo Caballero"
       ],
@@ -66,7 +66,7 @@
           "url": "https://www.nber.org/papers/w34325"
         }
       ],
-      "abstract": "Forward guidance has recently been contested, most visibly in the United States. We study its benefits and costs in a model where monetary policy operates through financial conditions. Noisy flows move those conditions and create output gaps because the policy rate adjusts gradually. Guidance reveals the central bank's view of future demand, reducing policy uncertainty and inducing arbitrageurs to absorb more financial noise. But guidance also moves financial conditions on announcement. On average, this movement raises output-gap variance. Optimal guidance balances these effects. It rises with financial noise, policy uncertainty, and the persistence of the central bank's view. We then study the form of guidance. Markets that disagree with the central bank about near-term shocks want to know its policy stance once it comes around to their view. An average projection does not provide it. A projection conditional on the market's scenario does, and so conveys more of the central bank's view. Among the variables the central bank could project, a projection of neutral financial conditions, FCI*, isolates its macroeconomic view. Interest rate and macroeconomic projections also reflect its view of risk premia, so they convey less for a given communication effort."
+      "abstract": "Forward guidance reduces the impact of financial noise on aggregate demand, but more communication is not always better for stabilization. By reducing uncertainty about future policy, guidance encourages arbitrageurs to absorb noisy flows and dampens their effects on financial conditions. Announcements about future policy also change current asset prices, even when the financial conditions appropriate for current stabilization have not changed. Optimal guidance balances improved noise absorption against this announcement cost. Greater financial noise, uncertainty about subsequent revisions to the central bank's view, and persistence of that view increase the optimal guidance intensity. Data dependence also determines what guidance must convey when markets disagree with the central bank's outlook. Markets want to know its policy response if incoming data confirm their own view. A baseline projection partly reflects a near-term outlook that markets expect the central bank to revise, leaving the relevant policy stance unresolved. A projection conditional on the market's scenario reveals that stance and allows the central bank to deliver more guidance."
     },
     {
       "title": "Financial Conditions Targeting",
