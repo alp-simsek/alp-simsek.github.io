@@ -69,6 +69,20 @@
       "abstract": "Forward guidance reduces the impact of financial noise on aggregate demand, but more communication is not always better for stabilization. By reducing uncertainty about future policy, guidance encourages arbitrageurs to absorb noisy flows and dampens their effects on financial conditions. Announcements about future policy also change current asset prices, even when the financial conditions appropriate for current stabilization have not changed. Optimal guidance balances improved noise absorption against this announcement cost. Greater financial noise and policy uncertainty increase the optimal guidance intensity. The form of guidance also matters when markets disagree with the central bank's outlook. Since policy is data dependent, markets want to know the policy response if incoming data confirm their own view. A baseline projection does not provide it. A projection conditional on the market's scenario does, and allows the central bank to deliver more guidance."
     },
     {
+      "title": "Lost in Translation: Central Bank Projections and Financial Conditions",
+      "coauthors": [
+        "Ricardo Caballero"
+      ],
+      "year": "2026",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "https://www.dropbox.com/scl/fi/pl1amenimusdwbap9k2bu/LostInTranslation_Public.pdf?rlkey=wxtoabwmu5webbbl5jt0lwjmr&dl=0"
+        }
+      ],
+      "abstract": "What form should central bank forward guidance take? We study this question in a model with financial noise, limits to arbitrage, and disagreement about monetary transmission. A projection of financial conditions reduces arbitrageurs' policy uncertainty and recruits them to insulate financial conditions from noise. In contrast, projections of the macroeconomic outlook or the policy rate, which many central banks provide in practice, do not achieve the same benefit. Arbitrageurs cannot fully translate them into financial conditions, because they do not know the central bank's model of monetary transmission. Macroeconomic and rate projections are therefore lost in translation."
+    },
+    {
       "title": "Financial Conditions Targeting",
       "coauthors": [
         "Ricardo Caballero",
